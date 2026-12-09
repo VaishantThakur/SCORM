@@ -1,0 +1,12 @@
+package,version,title,start_page,status,reason
+ContentPackagingOneFilePerSCO_SCORM12.zip,1.2,Golf Explained - CP One File Per SCO,Playing/Playing.html,PASS,
+ContentPackagingOneFilePerSCO_SCORM20043rdEdition.zip,2004,Golf Explained - CP One File Per SCO,Playing/Playing.html,PASS,
+ContentPackagingSingleSCO_SCORM12.zip,1.2,Golf Explained - CP Single SCO,shared/launchpage.html,PASS,
+ContentPackagingSingleSCO_SCORM20042ndEdition.zip,2004,Golf Explained - CP Single SCO,shared/launchpage.html,PASS,
+ContentPackagingSingleSCO_SCORM20043rdEdition.zip,2004,Golf Explained - CP Single SCO,shared/launchpage.html,PASS,
+corrupt.zip,,,,FAIL,invalid ZIP file
+fake.zip,,,,FAIL,invalid ZIP file
+missing_manifest.zip,,,,FAIL,Manifest missing from root
+missing_start_page.zip,1.2,Broken Course,missing.html,FAIL,Start page missing from ZIP
+zip_bomb_simulation.zip,,,,FAIL,Possible ZIP bomb: excessive compression ratio
+zip_slip.zip,,,,FAIL,Unsafe ZIP path: ../../file.txt
